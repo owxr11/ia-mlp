@@ -1,0 +1,24 @@
+# Entorno virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datos originales (se comparte el mosaico y el CSV)
+data/raw/
+
+# Modelos entrenados (descomenta la excepción para el modelo final)
+*.yml
+# !models/final_model.yml
+
+# Otros
+*.log
+.env
