@@ -14,7 +14,7 @@ Thumbs.db
 
 # Datos originales (se comparte el mosaico y el CSV)
 data/raw/
-
+data/original/
 # Modelos entrenados (descomenta la excepción para el modelo final)
 *.yml
 # !models/final_model.yml

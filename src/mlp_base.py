@@ -261,13 +261,14 @@ def main():
     """
 
     # === INICIO: CONFIGURACIÓN (ARCHIVOS Y PARTICIONES) ===    
-    #
-    file_features = "diabetes.csv"
+    
+    # file_features = "diabetes.csv"
     # file_features = "HuMoments_shape.csv"
     # file_features = "digitsHOG100.csv"
     # file_features = "Edges_Table_raw7.csv"
-    #
-    folder_features = ""
+    
+    file_features = "feature_table.csv"
+    folder_features = "./data/processed/"
     #
     n_folds = 5  # Número de particiones para la prueba de clasificación
     #
