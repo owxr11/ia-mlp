@@ -1,0 +1,60 @@
+Loading feature and label matrix "data\processed\feature_table.csv".
+Loaded 2100 samples with 6 features + label.
+
+5-fold stratified cross-validation, 3 classes.
+Hyperparameters: method=0, param1=0.0001, param2=0.01, max_iter=5000, epsilon=1e-07, hidden=None, SEED=None
+
+Fold 1: accuracy = 0.9714
+Confusion matrix (rows = true class, columns = predicted):
+[[136   3   1]
+ [  7 133   0]
+ [  1   0 139]]
+
+Fold 2: accuracy = 0.9667
+Confusion matrix (rows = true class, columns = predicted):
+[[133   4   3]
+ [  3 137   0]
+ [  3   1 136]]
+
+Fold 3: accuracy = 0.9548
+Confusion matrix (rows = true class, columns = predicted):
+[[131   9   0]
+ [  7 133   0]
+ [  3   0 137]]
+
+Fold 4: accuracy = 0.9476
+Confusion matrix (rows = true class, columns = predicted):
+[[132   6   2]
+ [ 10 130   0]
+ [  3   1 136]]
+
+Fold 5: accuracy = 0.9548
+Confusion matrix (rows = true class, columns = predicted):
+[[129   4   7]
+ [  8 132   0]
+ [  0   0 140]]
+
+==================================================
+SUMMARY
+==================================================
+Fold 1: 0.9714
+Fold 2: 0.9667
+Fold 3: 0.9548
+Fold 4: 0.9476
+Fold 5: 0.9548
+
+Mean accuracy : 0.9590
+Std deviation : 0.0097  (sample std, ddof=1)
+Best fold     : 1 (0.9714)
+Worst fold    : 4 (0.9476)
+
+Combined confusion matrix (sum of the 5 folds, all samples):
+[[661  26  13]
+ [ 35 665   0]
+ [ 10   2 688]]
+Accuracy of the combined matrix: 0.9590
+
+Per-class metrics (from the combined matrix):
+  papel    recall = 0.9443   precision = 0.9363
+  piedra   recall = 0.9500   precision = 0.9596
+  tijera   recall = 0.9829   precision = 0.9815
